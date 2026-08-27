@@ -1,0 +1,43 @@
+# Backend
+venv/
+venv_fresh/
+backend/venv/
+backend/venv_fresh/
+backend/db.sqlite3
+backend/__pycache__/
+backend/*/migrations/__pycache__/
+backend/*.pyc
+backend/*/migrations/*.pyc
+!backend/*/migrations/__init__.py
+backend/.env
+backend/.env.local
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.DS_Store
+frontend/.env.local
+frontend/.env.*.local
+frontend/*.log
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Project
+*.db
+*.sqlite
+*.sqlite3
+.env
+.env.local

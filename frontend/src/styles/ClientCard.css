@@ -1,0 +1,60 @@
+.client-card {
+    background: white;
+    border-radius: 8px;
+    padding: 1.5rem;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.client-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+}
+
+.client-card h3 {
+    font-size: 1.25rem;
+    color: #2c3e50;
+    margin-bottom: 0.5rem;
+}
+
+.contact-info {
+    color: #7f8c8d;
+    font-size: 0.85rem;
+    margin-bottom: 1rem;
+}
+
+.incomplete-count {
+    color: #e74c3c;
+    font-size: 0.85rem;
+    margin: 0.5rem 0;
+}
+
+.btn-view {
+    display: inline-block;
+    background-color: #3498db;
+    color: white;
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+    margin-top: 1rem;
+    font-size: 0.9rem;
+}
+
+.btn-view:hover {
+    background-color: #2980b9;
+}
+
+@media (max-width: 768px) {
+    .client-card {
+        padding: 1rem;
+    }
+
+    .client-card h3 {
+        font-size: 1.1rem;
+    }
+
+    .contact-info {
+        font-size: 0.8rem;
+    }
+}
